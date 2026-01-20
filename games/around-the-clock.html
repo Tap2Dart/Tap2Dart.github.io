@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Around the Clock</title>
+    <link rel="stylesheet" href="../sty/around-the-clock.css">
+</head>
+
+<body>
+
+<!----------------------------------------->
+<!--             MAIN CONTENT            -->
+<!----------------------------------------->
+
+<!-- TOP LEVEL NAVIGATION BAR -->
+<div class="navbar">
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="content">
+
+    <!-- LEFT CONTAINER -->
+    <div class="container-left">
+        <div id="player-1-container">
+            <h1>Player 1</h1>
+            <div class="next">
+                <label>-</label>
+            </div>
+            <div class="throws">
+                <div class="throw-1">
+                    <label>Throw</label>
+                </div>
+                <div class="throw-2">
+                    <label>Throw</label>
+                </div>
+                <div class="throw-3">
+                    <label>Throw</label>
+                </div>
+            </div>
+        </div>
+        <div id="player-3-container">
+            <h1>Player 1</h1>
+            <div class="next">
+                <label>-</label>
+            </div>
+            <div class="throws">
+                <div class="throw-1">
+                    <label>Throw</label>
+                </div>
+                <div class="throw-2">
+                    <label>Throw</label>
+                </div>
+                <div class="throw-3">
+                    <label>Throw</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MIDDLE CONTAINER -->
+    <div class="container-middle">
+        <!-- top level reset button -->
+        <div class="button-container-top">
+            <button id="button-reset">RESET</button>
+        </div>
+
+        <!-- dartboard in the middle -->
+        <div class="button-container-middle">
+            <button id="button-hit">HIT</button>
+            <button id="button-miss">MISS</button>
+        </div>
+
+        <!-- footer level miss und back button -->
+        <div class="button-container-bottom">
+            <button id="button-back">BACK</button>
+        </div>
+    </div>
+
+    <!-- RIGHT CONTAINER -->
+    <div class="container-right">
+        <div id="player-2-container">
+            <h1>Player 1</h1>
+            <div class="next">
+                <label>-</label>
+            </div>
+            <div class="throws">
+                <div class="throw-1">
+                    <label>Throw</label>
+                </div>
+                <div class="throw-2">
+                    <label>Throw</label>
+                </div>
+                <div class="throw-3">
+                    <label>Throw</label>
+                </div>
+            </div>
+        </div>
+        <div id="player-4-container">
+            <h1>Player 1</h1>
+            <div class="next">
+                <label>-</label>
+            </div>
+            <div class="throws">
+                <div class="throw-1">
+                    <label>Throw</label>
+                </div>
+                <div class="throw-2">
+                    <label>Throw</label>
+                </div>
+                <div class="throw-3">
+                    <label>Throw</label>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!----------------------------------------->
+<!--            POPUP WINDOWS            -->
+<!----------------------------------------->
+
+<!-- SETTINGS WINDOW -->
+<div class="popup-overlay-settings-window">
+    <div class="popup-einstellungen-settings-window">
+        <!-- headding -->
+        <div>
+            <label>AROUND THE CLOCK</label>
+        </div>
+        <!-- list of players -->
+        <div class="player-container">
+            <button id="player-1" >Player 1</button>
+            <button id="player-2" >Player 2</button>
+            <button id="player-3" >Player 3</button>
+            <button id="player-4" >Player 4</button>
+        </div>
+        <div class="save-container">
+            <button id="save-button">SAVE</button>
+        </div>
+    </div>
+</div>
+
+<!-- WIN WINDOW -->
+<div class="popup-overlay-win-window">
+    <div class="popup-einstellungen-win-window">
+        <div>
+            <label>XXX won!</label>
+        </div>
+        <div class="stats-container-win-window">
+
+        </div>
+        <div class="rematch-container">
+            <button id="rematch-button">REMATCH</button>
+        </div>
+    </div>
+</div>
+
+
+<!----------------------------------------->
+<!--               SCRIPTS               -->
+<!----------------------------------------->
+
+<!-- BOARD -->
+<script src="/src/around-the-clock.js"></script>
+
+</body>
+</html>

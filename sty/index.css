@@ -1,0 +1,142 @@
+body {
+    background: #3d5168;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 20px;
+    left: 25px;
+    right: 25px;
+
+    height: 70px;
+    padding: 0 20px;
+
+    background-color: rgba(255, 255, 255, 0.05);
+
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    border-color: black;
+
+    overflow: hidden;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 45px;
+}
+
+.logo h1 {
+    margin: 0;
+    font-weight: bold;
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+}
+
+.links button {
+    font-weight: bold;
+    font-size: 1rem;
+
+    color: #ffffff;
+    background: transparent;
+
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+
+    transition: transform 0.25s ease-in,  transform 0.15s ease-out,  background-color 0.25s ease-in, background-color 0.15s ease-out;
+}
+
+.links button:hover {
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: scale(0.98);
+}
+
+.links button:active {
+    transform: scale(0.90);
+}
+
+.content {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    width: 300px;
+    margin-top: 140px;
+}
+
+.button-container button {
+    background-color: #ff4e51;
+    color: #000;
+    border: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 130px;
+    height: 70px;
+    transition: transform 0.25s ease-in, transform 0.15s ease-out, background-color 0.25s ease-in, background-color 0.15s ease-out;
+}
+
+
+.button-container button:hover {
+    background-color: #ff2b59;
+    transform: scale(0.98);
+}
+
+.button-container button:active {
+    transform: scale(0.90);
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        height: auto;
+        padding: 16px 20px;
+        gap: 12px;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .links {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+}
